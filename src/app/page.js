@@ -3,28 +3,33 @@ import OrderForm from "../components/OrderForm";
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-white text-black">
+    <main className="min-h-screen bg-white text-black overflow-x-hidden">
       {/* Header */}
       <header className="bg-white border-b border-gray-200 sticky top-0 z-50">
-        <div className="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 py-3 sm:py-4 flex flex-wrap items-center justify-between">
           <div className="flex items-center space-x-3">
-            <img src="/WebCraft_studio_logo.png" alt="Webcraft Studio" className="h-24 w-auto" />
-            <span className="text-xl font-bold">Webcraft Studio</span>
+            <img src="/WebCraft_studio_logo.png" alt="Webcraft Studio" className="h-24 sm:h-28 w-auto" />
+            <span className="text-lg sm:text-xl font-bold">Webcraft Studio</span>
           </div>
-          <nav className="hidden md:flex space-x-6">
+          <nav className="hidden md:flex space-x-4 text-sm sm:text-base">
             <a href="#packages" className="text-gray-600 hover:text-black transition">Packages</a>
             <a href="#how-it-works" className="text-gray-600 hover:text-black transition">How It Works</a>
             <a href="#contact" className="text-gray-600 hover:text-black transition">Contact</a>
           </nav>
+          <div className="flex md:hidden flex-wrap gap-3 text-sm mt-3 w-full justify-center">
+            <a href="#packages" className="text-gray-600 hover:text-black">Packages</a>
+            <a href="#how-it-works" className="text-gray-600 hover:text-black">How It Works</a>
+            <a href="#contact" className="text-gray-600 hover:text-black">Contact</a>
+          </div>
         </div>
       </header>
 
-      <section className="text-center py-20 px-6 bg-gradient-to-b from-gray-50 to-white">
-        <h1 className="text-5xl font-bold mb-4 flex items-center justify-center space-x-3">
-          <img src="/WebCraft_studio_logo.png" alt="Webcraft Studio Logo" className="h-[140px] w-auto" />
+      <section className="text-center py-16 sm:py-20 px-4 sm:px-6 bg-gradient-to-b from-gray-50 to-white">
+        <h1 className="text-4xl sm:text-5xl font-bold mb-4 flex flex-col sm:flex-row items-center justify-center sm:space-x-3">
+          <img src="/WebCraft_studio_logo.png" alt="Webcraft Studio Logo" className="h-[110px] sm:h-[140px] w-auto mb-3 sm:mb-0" />
           <span>Webcraft Studio</span>
         </h1>
-        <p className="text-lg mb-6 max-w-2xl mx-auto">
+        <p className="text-base sm:text-lg mb-6 max-w-md sm:max-w-2xl mx-auto">
           Professional website services for individuals and small businesses. 
           Get your dream website built by experts in record time.
         </p>

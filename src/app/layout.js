@@ -14,8 +14,18 @@ const geistMono = Geist_Mono({
 export const metadata = {
   title: "Webcraft Studio",
   description: "Professional website services for individuals and small businesses. Get your dream website built by experts in record time.",
+  viewport: {
+    width: 'device-width',
+    initialScale: 1,
+    maximumScale: 1,
+  },
   icons: {
-    icon: '/WebCraft_studio_logo.png',
+    icon: [
+      { url: '/WebCraft_studio_logo.png', sizes: 'any', type: 'image/png' },
+      { url: '/WebCraft_studio_logo.png', sizes: '192x192', type: 'image/png' },
+      { url: '/WebCraft_studio_logo.png', sizes: '512x512', type: 'image/png' },
+    ],
+    apple: '/WebCraft_studio_logo.png',
   },
 };
 
