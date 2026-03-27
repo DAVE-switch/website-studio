@@ -4,8 +4,26 @@ import OrderForm from "../components/OrderForm";
 export default function Home() {
   return (
     <main className="min-h-screen bg-white text-black">
+      {/* Header */}
+      <header className="bg-white border-b border-gray-200 sticky top-0 z-50">
+        <div className="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+          <div className="flex items-center space-x-3">
+            <img src="/WebCraft_studio_logo.png" alt="Webcraft Studio" className="h-24 w-auto" />
+            <span className="text-xl font-bold">Webcraft Studio</span>
+          </div>
+          <nav className="hidden md:flex space-x-6">
+            <a href="#packages" className="text-gray-600 hover:text-black transition">Packages</a>
+            <a href="#how-it-works" className="text-gray-600 hover:text-black transition">How It Works</a>
+            <a href="#contact" className="text-gray-600 hover:text-black transition">Contact</a>
+          </nav>
+        </div>
+      </header>
+
       <section className="text-center py-20 px-6 bg-gradient-to-b from-gray-50 to-white">
-        <h1 className="text-5xl font-bold mb-4">Webcraft Studio</h1>
+        <h1 className="text-5xl font-bold mb-4 flex items-center justify-center space-x-3">
+          <img src="/WebCraft_studio_logo.png" alt="Webcraft Studio Logo" className="h-[140px] w-auto" />
+          <span>Webcraft Studio</span>
+        </h1>
         <p className="text-lg mb-6 max-w-2xl mx-auto">
           Professional website services for individuals and small businesses. 
           Get your dream website built by experts in record time.
