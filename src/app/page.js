@@ -5,7 +5,7 @@ export default function Home() {
   return (
     <main className="min-h-screen bg-white text-black">
       <section className="text-center py-20 px-6 bg-gradient-to-b from-gray-50 to-white">
-        <h1 className="text-5xl font-bold mb-4">Website Studio</h1>
+        <h1 className="text-5xl font-bold mb-4">Webcraft Studio</h1>
         <p className="text-lg mb-6 max-w-2xl mx-auto">
           Professional website services for individuals and small businesses. 
           Get your dream website built by experts in record time.
@@ -15,7 +15,7 @@ export default function Home() {
         </button>
       </section>
 
-      <section className="py-16 px-6">
+      <section id="packages" className="py-16 px-6">
         <h2 className="text-3xl font-semibold text-center mb-10">Our Packages</h2>
 
         <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
@@ -56,7 +56,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="py-16 px-6 bg-gray-50">
+      <section id="how-it-works" className="py-16 px-6 bg-gray-50">
         <h2 className="text-3xl font-semibold text-center mb-10">How It Works</h2>
         <div className="max-w-4xl mx-auto grid md:grid-cols-4 gap-6">
           <div className="text-center">
@@ -155,7 +155,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="py-16 px-6 text-center bg-gray-50">
+      <section id="contact" className="py-16 px-6 text-center bg-gray-50">
         <h2 className="text-3xl font-semibold mb-4">Contact Info</h2>
         <div className="max-w-2xl mx-auto">
           <div className="grid md:grid-cols-2 gap-6">
@@ -180,6 +180,45 @@ export default function Home() {
       <section className="py-16 px-6">
         <OrderForm />
       </section>
+
+      {/* Footer */}
+      <footer className="bg-gray-900 text-white py-12 px-6">
+        <div className="max-w-6xl mx-auto grid md:grid-cols-4 gap-8">
+          <div>
+            <h3 className="text-xl font-bold mb-4">Webcraft Studio</h3>
+            <p className="text-gray-400">Professional website services for individuals and small businesses.</p>
+          </div>
+          
+          <div>
+            <h4 className="font-bold mb-4">Quick Links</h4>
+            <ul className="space-y-2">
+              <li><a href="#packages" className="text-gray-400 hover:text-white">Packages</a></li>
+              <li><a href="#how-it-works" className="text-gray-400 hover:text-white">How It Works</a></li>
+              <li><a href="#contact" className="text-gray-400 hover:text-white">Contact</a></li>
+            </ul>
+          </div>
+          
+          <div>
+            <h4 className="font-bold mb-4">Legal</h4>
+            <ul className="space-y-2">
+              <li><a href="/terms" className="text-gray-400 hover:text-white">Terms of Service</a></li>
+              <li><a href="/privacy" className="text-gray-400 hover:text-white">Privacy Policy</a></li>
+              <li><a href="/refund" className="text-gray-400 hover:text-white">Refund Policy</a></li>
+            </ul>
+          </div>
+          
+          <div>
+            <h4 className="font-bold mb-4">Contact</h4>
+            <p className="text-gray-400">fhatomtech@gmail.com</p>
+            <p className="text-gray-400">Response within 24 hours</p>
+            <p className="text-gray-400">Mon-Fri: 9AM-6PM EST</p>
+          </div>
+        </div>
+        
+        <div className="max-w-6xl mx-auto mt-8 pt-8 border-t border-gray-800 text-center">
+          <p className="text-gray-400">© 2026 Webcraft Studio. All rights reserved.</p>
+        </div>
+      </footer>
     </main>
   );
 }
